@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户登录 - 智慧购物商城</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <h1>智慧购物商城</h1>
+                <p class="student-info">学号: 25216950122 | 姓名: 叶希龙</p>
+            </div>
+            
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="login">登录</button>
+                <button class="tab-btn" data-tab="register">注册</button>
+            </div>
+
+            <!-- 登录表单 -->
+            <form id="loginForm" class="auth-form active">
+                <div class="form-group">
+                    <label for="loginUsername">用户名/邮箱</label>
+                    <input type="text" id="loginUsername" name="username" required>
+                    <span class="error-msg" id="loginUsernameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">密码</label>
+                    <input type="password" id="loginPassword" name="password" required>
+                    <span class="error-msg" id="loginPasswordError"></span>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="rememberMe">
+                        <span>记住我</span>
+                    </label>
+                    <a href="#" class="forgot-password">忘记密码?</a>
+                </div>
+                <button type="submit" class="submit-btn">登录</button>
+                <div class="form-footer">
+                    <p>还没有账号? <a href="#" class="switch-form" data-target="register">立即注册</a></p>
+                </div>
+            </form>
+
+            <!-- 注册表单 -->
+            <form id="registerForm" class="auth-form">
+                <div class="form-group">
+                    <label for="regUsername">用户名</label>
+                    <input type="text" id="regUsername" name="username" required>
+                    <span class="error-msg" id="regUsernameError"></span>
+                    <span class="help-text">3-20个字符,仅支持字母、数字、下划线</span>
+                </div>
+                <div class="form-group">
+                    <label for="regEmail">邮箱</label>
+                    <input type="email" id="regEmail" name="email" required>
+                    <span class="error-msg" id="regEmailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="regPassword">密码</label>
+                    <input type="password" id="regPassword" name="password" required>
+                    <span class="error-msg" id="regPasswordError"></span>
+                    <span class="help-text">至少6个字符,包含字母和数字</span>
+                </div>
+                <div class="form-group">
+                    <label for="regConfirmPassword">确认密码</label>
+                    <input type="password" id="regConfirmPassword" name="confirmPassword" required>
+                    <span class="error-msg" id="regConfirmPasswordError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="regPhone">手机号</label>
+                    <input type="tel" id="regPhone" name="phone" required>
+                    <span class="error-msg" id="regPhoneError"></span>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="agreeTerms" required>
+                        <span>我已阅读并同意 <a href="#">用户协议</a> 和 <a href="#">隐私政策</a></span>
+                    </label>
+                </div>
+                <button type="submit" class="submit-btn">注册</button>
+                <div class="form-footer">
+                    <p>已有账号? <a href="#" class="switch-form" data-target="login">立即登录</a></p>
+                </div>
+            </form>
+
+            <div class="back-home">
+                <a href="index.html">← 返回首页</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

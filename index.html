@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧购物商城 - 首页</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>智慧购物商城</h1>
+                    <span class="student-info">学号: 25216950122 | 姓名: 叶希龙</span>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索商品...">
+                    <button id="searchBtn">搜索</button>
+                </div>
+                <div class="user-actions">
+                    <a href="login.html" id="loginLink">登录</a>
+                    <a href="register.html">注册</a>
+                    <a href="cart.html" class="cart-link">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul id="categoryList">
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="#" data-category="electronics">电子产品</a></li>
+                    <li><a href="#" data-category="clothing">服装鞋包</a></li>
+                    <li><a href="#" data-category="food">食品生鲜</a></li>
+                    <li><a href="#" data-category="books">图书音像</a></li>
+                    <li><a href="#" data-category="home">家居生活</a></li>
+                    <li><a href="center.html">个人中心</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 轮播图 -->
+    <section class="banner">
+        <div class="slider" id="slider">
+            <div class="slide active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="slide-content">
+                    <h2>新品上市</h2>
+                    <p>全场5折起</p>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="slide-content">
+                    <h2>限时抢购</h2>
+                    <p>好物推荐</p>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="slide-content">
+                    <h2>品质保证</h2>
+                    <p>正品低价</p>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" id="prevBtn">‹</button>
+        <button class="slider-btn next" id="nextBtn">›</button>
+        <div class="slider-dots" id="sliderDots"></div>
+    </section>
+
+    <!-- 商品分类快捷入口 -->
+    <section class="categories container">
+        <h2 class="section-title">商品分类</h2>
+        <div class="category-grid">
+            <div class="category-item" data-category="electronics">
+                <h3>电子产品</h3>
+            </div>
+            <div class="category-item" data-category="clothing">
+                <h3>服装鞋包</h3>
+            </div>
+            <div class="category-item" data-category="food">
+                <h3>食品生鲜</h3>
+            </div>
+            <div class="category-item" data-category="books">
+                <h3>图书音像</h3>
+            </div>
+            <div class="category-item" data-category="home">
+                <h3>家居生活</h3>
+            </div>
+            <div class="category-item" data-category="sports">
+                <h3>运动户外</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门商品 -->
+    <section class="products container">
+        <h2 class="section-title">热门商品</h2>
+        <div class="filter-bar">
+            <select id="sortSelect">
+                <option value="default">默认排序</option>
+                <option value="price-asc">价格从低到高</option>
+                <option value="price-desc">价格从高到低</option>
+                <option value="sales">销量优先</option>
+            </select>
+        </div>
+        <div class="product-grid" id="productList">
+            <!-- 商品将通过JavaScript动态加载 -->
+        </div>
+        <div class="loading" id="loading">加载中...</div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>智慧购物商城致力于为用户提供优质的购物体验</p>
+                </div>
+                <div class="footer-section">
+                    <h3>客户服务</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">售后服务</a></li>
+                        <li><a href="#">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>项目信息</h3>
+                    <p>学号: 25216950122</p>
+                    <p>课程作业: 网页设计大作业</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 智慧购物商城. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

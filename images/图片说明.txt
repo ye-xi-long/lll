@@ -1,0 +1,65 @@
+# 图片资源说明
+
+由于项目使用的是占位图片路径,您需要准备以下图片资源:
+
+## 需要的图片列表
+
+### 轮播图 (建议尺寸: 1200x400px)
+- banner1.jpg
+- banner2.jpg  
+- banner3.jpg
+
+### 商品图片 (建议尺寸: 500x500px)
+- product1.jpg  (iPhone 15 Pro Max)
+- product2.jpg  (MacBook Pro)
+- product3.jpg  (戴森吸尘器)
+- product4.jpg  (Nike运动鞋)
+- product5.jpg  (索尼耳机)
+- product6.jpg  (坚果礼包)
+- product7.jpg  (计算机书籍)
+- product8.jpg  (净水器)
+- product9.jpg  (iPad)
+- product10.jpg (运动套装)
+- product11.jpg (海鲜礼盒)
+- product12.jpg (书架)
+
+### 其他图片
+- default-avatar.jpg (默认头像, 建议尺寸: 200x200px)
+- placeholder.jpg (占位图, 建议尺寸: 500x500px)
+
+## 图片获取方式
+
+### 方式1: 使用在线占位图服务
+您可以使用以下占位图服务临时替代:
+- https://via.placeholder.com/500x500
+- https://picsum.photos/500/500
+- https://dummyimage.com/500x500
+
+### 方式2: 从真实网站保存
+按照实验步骤说明,访问淘宝、京东等电商网站:
+1. 找到需要的商品图片
+2. 右键点击图片 -> "图片另存为"
+3. 保存到 images 目录
+
+### 方式3: 自己设计
+使用Photoshop、Figma等设计工具自行设计
+
+## 图片命名规则
+- 使用小写字母和数字
+- 使用连字符(-)而非下划线
+- 使用有意义的文件名
+- 统一使用.jpg或.png格式
+
+## 临时解决方案
+如果暂时没有图片,页面已经添加了错误处理:
+```javascript
+onerror="this.src='images/placeholder.jpg'"
+```
+这样即使图片加载失败也不会影响页面使用。
+
+## 注意事项
+1. 确保图片大小合适,避免文件过大影响加载速度
+2. 建议使用压缩后的图片
+3. 保持图片比例一致,使页面更美观
+4. 使用JPG格式可以减小文件大小
+5. 如需透明背景,使用PNG格式

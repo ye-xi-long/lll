@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车 - 智慧购物商城</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1><a href="index.html">智慧购物商城</a></h1>
+                    <span class="student-info">学号: 25216950122</span>
+                </div>
+                <div class="user-actions">
+                    <a href="index.html">继续购物</a>
+                    <a href="center.html">个人中心</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 购物车内容 -->
+    <section class="cart-section container">
+        <h1 class="page-title">我的购物车</h1>
+
+        <div class="cart-steps">
+            <div class="step active">
+                <span class="step-number">1</span>
+                <span class="step-text">我的购物车</span>
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                <span class="step-text">确认订单信息</span>
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                <span class="step-text">支付订单</span>
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                <span class="step-text">完成</span>
+            </div>
+        </div>
+
+        <div class="cart-content">
+            <!-- 购物车为空 -->
+            <div class="empty-cart" id="emptyCart" style="display: none;">
+                <div class="empty-icon">🛒</div>
+                <p>购物车是空的</p>
+                <a href="index.html" class="btn-go-shopping">去购物</a>
+            </div>
+
+            <!-- 购物车列表 -->
+            <div class="cart-list" id="cartList">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th width="50">
+                                <input type="checkbox" id="selectAll">
+                            </th>
+                            <th width="80">图片</th>
+                            <th>商品信息</th>
+                            <th width="120">单价</th>
+                            <th width="150">数量</th>
+                            <th width="120">小计</th>
+                            <th width="80">操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cartItems">
+                        <!-- 购物车项目将通过JS动态加载 -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 购物车底部操作栏 -->
+            <div class="cart-footer" id="cartFooter">
+                <div class="footer-left">
+                    <label>
+                        <input type="checkbox" id="selectAllBottom">
+                        <span>全选</span>
+                    </label>
+                    <button class="btn-delete-selected" id="deleteSelectedBtn">删除选中</button>
+                    <button class="btn-clear-cart" id="clearCartBtn">清空购物车</button>
+                </div>
+                <div class="footer-right">
+                    <div class="total-info">
+                        <span>已选 <span id="selectedCount">0</span> 件商品</span>
+                        <span class="total-label">总计:</span>
+                        <span class="total-price">¥<span id="totalPrice">0.00</span></span>
+                    </div>
+                    <button class="btn-checkout" id="checkoutBtn">去结算</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 推荐商品 -->
+    <section class="recommended container">
+        <h2 class="section-title">为您推荐</h2>
+        <div class="product-grid" id="recommendedList">
+            <!-- 推荐商品将通过JS加载 -->
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2025 智慧购物商城. 学号: 25216950122</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

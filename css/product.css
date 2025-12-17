@@ -1,0 +1,358 @@
+/* 商品详情页样式 - product.css */
+
+.breadcrumb {
+    padding: 15px 0;
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.breadcrumb a {
+    color: var(--text-light);
+}
+
+.breadcrumb a:hover {
+    color: var(--primary-color);
+}
+
+.breadcrumb span {
+    margin: 0 8px;
+}
+
+.product-detail {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.product-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* 商品图片 */
+.product-images {
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+}
+
+.main-image {
+    width: 100%;
+    height: 500px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #fff;
+}
+
+.thumbnail-list {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+}
+
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.thumbnail.active {
+    border-color: var(--primary-color);
+}
+
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 商品信息 */
+.product-info h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.product-subtitle {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.product-price {
+    background: #fff3f3;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.price-box {
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.price-box .label {
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.current-price {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.original-price {
+    color: var(--text-light);
+    font-size: 18px;
+    text-decoration: line-through;
+}
+
+.sales-info {
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.product-specs {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.spec-item {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.spec-item .label {
+    color: var(--text-light);
+    margin-right: 10px;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.quantity-control button {
+    width: 35px;
+    height: 35px;
+    background: var(--white);
+    border: none;
+    font-size: 18px;
+    color: var(--text-color);
+}
+
+.quantity-control button:hover {
+    background: var(--bg-color);
+}
+
+.quantity-control input {
+    width: 50px;
+    height: 35px;
+    text-align: center;
+    border: none;
+    border-left: 1px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.action-buttons button {
+    flex: 1;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.btn-add-cart {
+    background: var(--accent-color);
+    color: var(--text-color);
+}
+
+.btn-add-cart:hover {
+    background: #ffd93d;
+}
+
+.btn-buy-now {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-buy-now:hover {
+    background: #ff5252;
+}
+
+.product-services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 20px;
+    background: var(--bg-color);
+    border-radius: 4px;
+}
+
+.service-item {
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+/* 商品详情标签页 */
+.product-tabs {
+    border-top: 1px solid var(--border-color);
+    padding-top: 30px;
+}
+
+.tab-headers {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.tab-header {
+    padding: 12px 0;
+    background: none;
+    color: var(--text-color);
+    font-size: 16px;
+    position: relative;
+}
+
+.tab-header.active {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.tab-header.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--primary-color);
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.3s;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.description-content {
+    line-height: 1.8;
+}
+
+.specs-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.specs-table tr {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.specs-table td {
+    padding: 15px;
+}
+
+.specs-table td:first-child {
+    width: 150px;
+    color: var(--text-light);
+    background: var(--bg-color);
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.review-item {
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.reviewer {
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.rating {
+    color: #ffd700;
+    margin-bottom: 8px;
+}
+
+.review-text {
+    color: var(--text-color);
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.review-date {
+    color: var(--text-light);
+    font-size: 12px;
+}
+
+/* 推荐商品 */
+.recommended {
+    margin: 30px auto;
+}
+
+/* 响应式设计 */
+@media (max-width: 968px) {
+    .product-main {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-images {
+        position: static;
+    }
+    
+    .main-image {
+        height: 400px;
+    }
+}

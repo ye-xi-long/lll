@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品详情 - 智慧购物商城</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1><a href="index.html">智慧购物商城</a></h1>
+                    <span class="student-info">学号: 25216950122</span>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索商品...">
+                    <button id="searchBtn">搜索</button>
+                </div>
+                <div class="user-actions">
+                    <a href="login.html" id="loginLink">登录</a>
+                    <a href="cart.html" class="cart-link">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 面包屑导航 -->
+    <div class="breadcrumb container">
+        <a href="index.html">首页</a>
+        <span>></span>
+        <span id="categoryBreadcrumb">商品分类</span>
+        <span>></span>
+        <span id="productBreadcrumb">商品详情</span>
+    </div>
+
+    <!-- 商品详情 -->
+    <section class="product-detail container">
+        <div class="product-main">
+            <!-- 商品图片 -->
+            <div class="product-images">
+                <div class="main-image">
+                    <img id="mainImage" src="" alt="商品图片">
+                </div>
+                <div class="thumbnail-list" id="thumbnailList">
+                    <!-- 缩略图将通过JS加载 -->
+                </div>
+            </div>
+
+            <!-- 商品信息 -->
+            <div class="product-info">
+                <h1 id="productName">商品名称</h1>
+                <div class="product-subtitle" id="productSubtitle">商品描述</div>
+                
+                <div class="product-price">
+                    <div class="price-box">
+                        <span class="label">价格:</span>
+                        <span class="current-price">¥<span id="productPrice">0</span></span>
+                        <span class="original-price">¥<span id="originalPrice">0</span></span>
+                    </div>
+                    <div class="sales-info">
+                        <span>已售 <span id="salesCount">0</span> 件</span>
+                    </div>
+                </div>
+
+                <div class="product-specs">
+                    <div class="spec-item">
+                        <span class="label">分类:</span>
+                        <span id="productCategory">未分类</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="label">库存:</span>
+                        <span id="stockCount">0</span> 件
+                    </div>
+                </div>
+
+                <div class="quantity-selector">
+                    <span class="label">数量:</span>
+                    <div class="quantity-control">
+                        <button id="decreaseBtn">-</button>
+                        <input type="number" id="quantity" value="1" min="1">
+                        <button id="increaseBtn">+</button>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn-add-cart" id="addToCartBtn">加入购物车</button>
+                    <button class="btn-buy-now" id="buyNowBtn">立即购买</button>
+                </div>
+
+                <div class="product-services">
+                    <div class="service-item">✓ 正品保证</div>
+                    <div class="service-item">✓ 7天无理由退换</div>
+                    <div class="service-item">✓ 全国包邮</div>
+                    <div class="service-item">✓ 闪电发货</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 商品详细描述 -->
+        <div class="product-tabs">
+            <div class="tab-headers">
+                <button class="tab-header active" data-tab="description">商品详情</button>
+                <button class="tab-header" data-tab="specs">规格参数</button>
+                <button class="tab-header" data-tab="reviews">用户评价</button>
+            </div>
+
+            <div class="tab-content active" id="description">
+                <div class="description-content" id="productDescription">
+                    <p>商品详细描述将在这里显示...</p>
+                </div>
+            </div>
+
+            <div class="tab-content" id="specs">
+                <table class="specs-table" id="specsTable">
+                    <tr>
+                        <td>品牌</td>
+                        <td id="brand">--</td>
+                    </tr>
+                    <tr>
+                        <td>型号</td>
+                        <td id="model">--</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="tab-content" id="reviews">
+                <div class="reviews-list" id="reviewsList">
+                    <div class="review-item">
+                        <div class="reviewer">用户123</div>
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <div class="review-text">商品质量很好,非常满意!</div>
+                        <div class="review-date">2025-12-08</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 推荐商品 -->
+    <section class="recommended container">
+        <h2 class="section-title">相关推荐</h2>
+        <div class="product-grid" id="recommendedList">
+            <!-- 推荐商品将通过JS加载 -->
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2025 智慧购物商城. 学号: 25216950122</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/product.js"></script>
+</body>
+</html>
